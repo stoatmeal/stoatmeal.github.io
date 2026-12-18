@@ -1,0 +1,117 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Poltawski+Nowy:ital,wght@0,400..700;1,400..700&display=swap");
+
+:root {
+	scrollbar-width: none;
+	overflow-y: clip;
+	overflow-x: hidden;
+}
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 100%;
+	}
+}
+body {
+	margin: 0;
+	animation-name: fadeIn;
+	animation-duration: 0.2s;
+}
+body.game {
+	text-align: center;
+}
+body.game h5 {
+	font-family: "Poltawski Nowy", serif;
+	font-weight: 400;
+	font-size: calc(1rem + 4vw);
+	color: #fffbec;
+	text-shadow: 2px 2px 4px #332a0d;
+	margin: 0.25vw;
+}
+body.game h6:first-of-type {
+	margin: calc(22.75vw) 0 -0.75vw 0;
+	text-decoration: underline;
+}
+body.game h5 + h6 {
+	margin: 0 0 21vw 0;
+	line-height: calc(1rem + 0.8vw);
+}
+body.game h6:first-of-type,
+body.game h5 + h6 {
+	font-family: "Poltawski Nowy", serif;
+	font-weight: 400;
+	font-size: calc(0.8rem + 0.8vw);
+	color: #fffbec;
+}
+body.game h6 a:link,
+body.game h6 a:visited {
+	color: #fffbec;
+	text-decoration: overline;
+}
+body.game h6 a:hover,
+body.game h6 a:focus {
+	color: #e5dab6;
+}
+body.game h6 a:active {
+	color: #aaa184;
+}
+body.game img.bg {
+	position: absolute;
+	z-index: -1;
+	width: 100vw;
+	top: 0;
+	left: 0;
+	filter: blur(2px);
+	filter: sepia(0.25);
+	mask-image: radial-gradient(black, black, black, transparent 63%);
+	opacity: 80%;
+}
+body.game p {
+	text-align: left;
+    color: #4b3f19;
+	font-family: "IBM Plex Serif", serif;
+	font-weight: 400;
+	font-size: 1.2rem;
+	line-height: 1.4rem;
+}
+body.design {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	gap: 8px;
+	margin-bottom: 4vw;
+}
+body.design a {
+	margin-bottom: -4px;
+}
+body.design img {
+	outline: 8px solid #ffffff85;
+}
+body.design img.large {
+	width: 100vw;
+	transform: scale(0.97);
+}
+body.design a:has(img.large) {
+	grid-column: 1 / span 4;
+}
+body.design a:hover img.large {
+	transform: scale(0.987);
+}
+body.design img.medium {
+	width: calc(50vw - 8px);
+	transform: scale(0.94);
+}
+body.design a:has(img.medium) {
+	grid-column-end: span 2;
+}
+body.design a:hover img.medium {
+	transform: scale(0.98);
+}
+body.design img.small {
+	width: calc(25vw - 8px);
+	transform: scale(0.88);
+}
+body.design a:hover img.small {
+	transform: scale(0.95);
+}
